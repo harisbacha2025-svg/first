@@ -1,2 +1,3 @@
 # first
-this is my first Repo
+this is my first Repo 
+haris bacha is the author
